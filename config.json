@@ -1,0 +1,25 @@
+{
+  "symbol": "XRP_USDT",
+  "data_days": 14,
+  "check_interval_seconds": 300,
+  "initial_balance_usdt": 1000.0,
+  "trade_amount_usdt": 100.0,
+  "rsi": {
+    "period": 14,
+    "buy_threshold": 35,
+    "sell_threshold": 65
+  },
+  "ema": {
+    "fast_period": 9,
+    "slow_period": 21
+  },
+  "macd": {
+    "fast_period": 12,
+    "slow_period": 26,
+    "signal_period": 9
+  },
+  "signal": {
+    "min_bullish_score": 2,
+    "min_bearish_score": 2
+  }
+}
